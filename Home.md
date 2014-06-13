@@ -1,8 +1,8 @@
 [Inverted F Example T](https://github.com/tvelliott/jPCBSim/blob/master/examples/default/results/model_top.gif)
 
-[Inverted F Example B](https://github.com/tvelliott/jPCBSim/blob/master/examples/default/results/model_bottom.gif)
+[Inverted F Example B](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/examples/default/results/model_bottom.gif)
 
-![S-Parameter Plot](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/examples/default/results/s-param.png)
+[S-Parameter Plot](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/examples/default/results/s-param.png)
 
 ![Smith Chart Plot](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/examples/default/results/smith_invertedF.gif)
 
