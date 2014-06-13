@@ -1,5 +1,7 @@
 **Features**<BR>
 -Generates output that can be directly solved with the openEMS FDTD field solver<BR><BR>
+-Graphically manage simulation parameters configurations for multiple projects.<BR><BR>
+-Microstrip calculator aids in converting to/from lumped element / distributed elements<BR><BR>
 -1 and 2 port planar (e.g. microstrip) pcb devices can be designed using eagle cad pcb design software.  Currently, only Gaussian excitation with lumped element terminations are supported.<BR><BR>
 -pcb thickness can be re-scaled upon import from eagle cad / hyperlynx / hyp2mat conversion.<BR><BR>
 -easy mesh generation.  automatic in most cases.<BR><BR>
