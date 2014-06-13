@@ -4,7 +4,7 @@
 
 [S-Parameter Plot](https://github.com/tvelliott/jPCBSim/blob/master/examples/default/results/s-param.png)
 
-[Smith Chart Plot](https://github.com/tvelliott/jPCBSim/blob/master/examples/default/results/smith_invertedF.gif)
+![Smith Chart Plot](https://raw.githubusercontent.com/tvelliott/jPCBSim/blob/master/examples/default/results/smith_invertedF.gif)
 
 ![Experimental Planar Band Pass Filter](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/src/jPCBSim/icons/icon1.png)
 
