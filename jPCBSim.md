@@ -3,7 +3,7 @@
 -1 and 2 port planar (e.g. microstrip) pcb devices can be designed using eagle cad pcb design software.  Currently, only Gaussian excitation with lumped element terminations are supported.<BR><BR>
 -pcb thickness can be re-scaled upon import from eagle cad hyperlynx conversion.<BR><BR>
 -easy mesh generation.  automatic in most cases.<BR><BR>
--post processing converts time-domain output from the field solver to frequency domain via FFT.  Currently, output includes s-parameter plots s11,s21.  Annotated Smith chart generation, and Touchstone s1p and s2p output for import to a circuit simulator such as QUCS.  The outputs are generated on a user-programmable period throughout the entire simulation.  The user can then see if the simulation should be aborted early for modifications.<BR><BR>
+-post processing converts time-domain output from the field solver to frequency domain via FFT.  Currently, output includes s-parameter plots s11,s21.  Annotated Smith chart generation, and Touchstone s1p and s2p output for import to a circuit simulator such as QUCS.  The outputs are generated on a user-programmable period throughout the entire simulation.  The user can monitor and decide if the simulation should be aborted early for modifications.<BR><BR>
 
 
 
