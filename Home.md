@@ -38,3 +38,5 @@ The goal of the jPCBSim application is to improve a users ability to maintain, c
 ![BPF Smith Chart](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/images/bpf_filter_smithchart.gif)<BR>
 **BPF Filter (Smith Chart Plot)**<BR>
 
+![Console output](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/images/console_output.gif)<BR>
+**Output from openEMS simulation being output to console**<BR>
