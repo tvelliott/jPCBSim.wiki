@@ -39,4 +39,4 @@ The goal of the jPCBSim application is to improve a users ability to maintain, c
 **BPF Filter (Smith Chart Plot)**<BR>
 
 ![Console output](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/images/console_output.gif)<BR>
-**Output from openEMS simulation being output to console**<BR>
+**Output from openEMS simulation is displayed on the console during a simulation**<BR>
