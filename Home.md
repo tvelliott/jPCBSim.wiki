@@ -28,3 +28,13 @@ The goal of the jPCBSim application is to improve a users ability to maintain, c
 
 ![Smith Chart Plot](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/examples/default/results/smith_invertedF.gif)
 **Inverted-F Antenna Example (Smith Chart plot S11)**<BR>
+
+![BPF Model](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/images/bpf_filter.gif)<BR>
+**BPF Filter**<BR>
+
+![BPF S-parameter](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/images/bpf_filter_sparm.gif)<BR>
+**BPF Filter (S-parameter)**<BR>
+
+![BPF Smith Chart](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/images/bpf_filter_smithchart.gif)<BR>
+**BPF Filter (Smith Chart Plot)**<BR>
+
