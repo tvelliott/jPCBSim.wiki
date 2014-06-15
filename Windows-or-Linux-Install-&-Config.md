@@ -14,3 +14,6 @@ Select Edit/Preferences in jPCBSim and define the locations of the openEMS,parav
 
 ![file location config](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/images/linux_config.png)<BR>
 **Configuring Locations Of External Binaries (Linux)**<BR><BR>
+
+**4)**<BR><BR>
+Exit the application.  Create a 'default' folder inside of your configured project folder.  Copy this file to the default folder: [default_pcb.m] (https://github.com/tvelliott/jPCBSim/raw/master/examples/default/default_pcb.m).  Even better, copy all the files from examples/default into the newly created default folder.  The next time you start jPCBSim the 'default' project should be loaded.  This will all be handled automatically in a future version.
