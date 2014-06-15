@@ -3,8 +3,11 @@ First step is to download and install openEMS, hyp2mat (part of the openEMS proj
 [openEMS Home Page](http://openems.de/start/index.php)<BR>
 [Paraview Home Page](http://www.paraview.org/)<BR>
 
-<BR>
 **2)**<BR><BR>
+Download the [jPCBSim Snapshot 2014-06-15  (zipped dist folder)](https://github.com/tvelliott/jPCBSim/raw/master/jpcbsim_snapshot.zip) and unzip.  If you have Java 1.7.x installed, then the software can be started by clicking on jPCBSim.jar in the dist folder, or 'java -jar jPCBSim' inside the dist folder.
+
+<BR>
+**3)**<BR><BR>
 Select Edit/Preferences in jPCBSim and define the locations of the openEMS,paraview binaries, and specify and folder that will contain your projects.
 ![file location config](https://raw.githubusercontent.com/tvelliott/jPCBSim/master/images/windows_config.png)<BR>
 **Configuring Locations Of External Binaries (Windows)**<BR><BR>
