@@ -16,4 +16,4 @@ Select Edit/Preferences in jPCBSim and define the locations of the openEMS,parav
 **Configuring Locations Of External Binaries (Linux)**<BR><BR>
 
 **4)**<BR><BR>
-<strike>Exit the application.  Create a 'default' folder inside of your configured project folder.  Copy this file to the default folder: [default_pcb.m] (https://github.com/tvelliott/jPCBSim/raw/master/examples/default/default_pcb.m).  Even better, copy all the files from examples/default into the newly created default folder.  The next time you start jPCBSim the 'default' project should be loaded.  This will all be handled automatically in a future version.</strike> created automatically now.
+The default project will be created in the project folder specified if it does not already exist.  You are now ready to press the 'Simulate' button.  As the simulation progresses, try switching between the Console, Smith Chart, and S-Parameter tabs.  
