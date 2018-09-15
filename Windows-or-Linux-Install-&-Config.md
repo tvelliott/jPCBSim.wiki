@@ -1,6 +1,6 @@
 **1)**<BR<BR>
 First step is to download and install openEMS, hyp2mat (part of the openEMS project), and paraview.<BR><BR>
-[openEMS Home Page](http://openems.de/start/index.php)<BR>
+[openEMS Home Page](http://openems.de/start/index.php)<BR>  For now, please build from the local fork of openEMS to prevent a bug when using dispersive materials.  https://github.com/tvelliott/openEMS-Project
 [Paraview Home Page](http://www.paraview.org/)<BR>
 
 **2)**<BR><BR>
